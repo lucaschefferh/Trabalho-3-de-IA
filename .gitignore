@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Software e material de terceiros (não redistribuir)
+sinta/
+sinta.zip
+Manual - Expert SINTA.pdf
+
+# Saídas geradas dentro das pastas das bases (cópias oficiais ficam em entrega/)
+base_*/*.bcm
+base_*/base_*.txt
